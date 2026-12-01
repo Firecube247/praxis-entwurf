@@ -1,0 +1,18 @@
+<svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <defs>
+        <clipPath id="tile">
+            <path d="M23,0C27.967,0 32,4.033 32,9L32,23C32,27.967 27.967,32 23,32L9,32C4.033,32 0,27.967 0,23L0,9C0,4.033 4.033,0 9,0L23,0Z"/>
+        </clipPath>
+    </defs>
+    <!-- filled waves, light (top) to dark (bottom): primary, primary-dark, ink -->
+    <g clip-path="url(#tile)">
+        <rect x="-2" y="-2" width="36" height="36" style="fill:rgb(91,155,235);"/>
+        <path d="M-2,40L-2,15.248L-0.001,13.0C6.878,5.264 18.427,14.999 26.999,14.999C29.999,14.999 32.001,13.0 29.999,11.002C31.092,11.11 34.0,12.0 34.0,14.0L34,40Z" style="fill:rgb(26,102,214);fill-rule:nonzero;"/>
+        <path d="M34,15.002L32.0,18.001C28.0,24.0 9.0,15.999 1.001,25.001L-2,28.378L-2,40L34,40Z" style="fill:rgb(18,74,156);"/>
+        <path d="M34,28.287L28.0,30.0C21.0,31.999 9.999,21.002 3.0,29.0L-2,34.714L-2,40L34,40Z" style="fill:rgb(11,37,64);"/>
+    </g>
+    <!-- tooth outline (unchanged) -->
+    <g transform="matrix(1.030928,0,0,0.985222,-1.010309,-1.389163)">
+        <path d="M11.4,7.5C8.8,7.5 6.8,9.6 6.8,12.4C6.8,14.3 7.5,15.8 8.2,17.4C8.9,19 9.1,20.9 9.4,22.7C9.7,25.6 10.4,27.8 11.8,27.8C13.3,27.8 13.7,25.7 14.1,23.6C14.5,22 15,20.8 16.5,20.8C18,20.8 18.5,22 18.9,23.6C19.3,25.7 19.7,27.8 21.2,27.8C22.6,27.8 23.3,25.6 23.6,22.7C23.8,20.9 24.1,19 24.8,17.4C25.5,15.8 26.2,14.3 26.2,12.4C26.2,9.6 24.2,7.5 21.6,7.5C19.6,7.5 18.5,8.5 16.5,8.5C14.5,8.5 13.4,7.5 11.4,7.5Z" style="fill:none;fill-rule:nonzero;stroke:white;stroke-width:2px;stroke-linecap:butt;stroke-miterlimit:4;"/>
+    </g>
+</svg>
